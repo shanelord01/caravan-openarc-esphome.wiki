@@ -13,6 +13,6 @@ Open Settings, **Switches**, **Customise switches** to change how switches and t
 - **Reset all:** puts every name, icon and hidden switch back to how RedVision has them.
 - **Save** at the top keeps your changes.
 
-The bottom of the page has the [[template|Van templates]] chooser.
+The **Van template** card at the bottom links to the [[Templates page|Van templates]].
 
 Circuits that RedVision holds on or off itself, like an entrance light that is always powered, are left out, as switching them would do nothing.
