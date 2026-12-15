@@ -1,4 +1,4 @@
-Caravan RedVision runs on a small ESP32-S3 board near your REDARC RedVision display. It talks to the display over Bluetooth and gives you a page on your phone, tablet or computer to see the battery, charging and water, and switch things on and off. Everything also shows up in Home Assistant.
+Openarc runs on a small ESP32-S3 board near your REDARC RedVision display. It talks to the display over Bluetooth and gives you a page on your phone, tablet or computer to see the battery, charging and water, and switch things on and off. Everything also shows up in Home Assistant.
 
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-redvision-esphome/images/home-phone.png" width="280" alt="Home page on a phone"> <img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-redvision-esphome/images/home-dark-winter.png" width="280" alt="Home page in winter colours, dark mode"></p>
 

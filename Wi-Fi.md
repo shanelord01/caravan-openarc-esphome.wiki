@@ -6,8 +6,8 @@ It joins the first network on the list that it can find, and moves down the list
 
 ## Setup hotspot
 
-If no saved network can be reached, the unit starts its own hotspot, **Caravan Atom Setup**, with no password. On a new unit, join it from your phone and a page opens to choose a network. A new unit runs it for the first hour after it starts: if you miss it, unplug the unit for a few seconds.
+If no saved network can be reached, the unit starts its own hotspot, **Openarc Setup**, with no password. On a new unit, join it from your phone and a page opens to choose a network. A new unit runs it for the first hour after it starts: if you miss it, unplug the unit for a few seconds.
 
 Once the unit has joined a network, the hotspot comes back whenever none of its networks can be reached. Once an admin password is set, anyone who joins gets the sign-in page, and changing the Wi-Fi there needs the admin password.
 
-Find the page at `http://caravan-atom.local`, or the unit's address from your router, like `http://192.168.2.124`. Always type `http://`.
+Find the page at `http://openarc.local`, or the unit's address from your router, like `http://192.168.2.124`. Always type `http://`.

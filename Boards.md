@@ -12,6 +12,6 @@ The AtomS3 Lite does everything if your router runs Tailscale or you use Home As
 2. Choose your board and plug it in (on a Freenove board, the port marked **USB-UART**).
 3. Click **Install**, pick the port, and set up Wi-Fi when it offers.
 
-Then open `http://caravan-atom.local` on the caravan Wi-Fi and follow the [[Setup]].
+Then open `http://openarc.local` on the caravan Wi-Fi and follow the [[Setup]].
 
 Full guide: [Install and set up](https://github.com/shanelord01/caravan-redvision-esphome/blob/caravan/docs/install.md).
