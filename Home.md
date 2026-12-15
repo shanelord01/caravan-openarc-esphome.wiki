@@ -1,8 +1,8 @@
 Openarc runs on a small ESP32-S3 board near your REDARC RedVision display. It talks to the display over Bluetooth and gives you a page on your phone, tablet or computer to see the battery, charging and water, and switch things on and off. Everything also shows up in Home Assistant.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-redvision-esphome/images/home-phone.png" width="280" alt="Home page on a phone"> <img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-redvision-esphome/images/home-dark-winter.png" width="280" alt="Home page in winter colours, dark mode"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-openarc-esphome/images/home-phone.png" width="280" alt="Home page on a phone"> <img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-openarc-esphome/images/home-dark-winter.png" width="280" alt="Home page in winter colours, dark mode"></p>
 
-Try it first in the **[demo](https://shanelord01.github.io/caravan-redvision-esphome/demo/)**, which runs the whole page with a sample caravan in your browser.
+Try it first in the **[demo](https://shanelord01.github.io/caravan-openarc-esphome/demo/)**, which runs the whole page with a sample caravan in your browser.
 
 ## Features
 
@@ -24,6 +24,6 @@ Try it first in the **[demo](https://shanelord01.github.io/caravan-redvision-esp
 | [[Home Assistant]] | Using the unit from Home Assistant |
 | [[Boards]] | Which board to buy and how to install |
 
-Full guides live in the project's [docs](https://github.com/shanelord01/caravan-redvision-esphome/tree/caravan/docs). Questions are welcome in [Discussions](https://github.com/shanelord01/caravan-redvision-esphome/discussions).
+Full guides live in the project's [docs](https://github.com/shanelord01/caravan-openarc-esphome/tree/caravan/docs). Questions are welcome in [Discussions](https://github.com/shanelord01/caravan-openarc-esphome/discussions).
 
 > This is a community project. It is not made, supported or endorsed by REDARC or Zone RV. Use it at your own risk.

@@ -1,7 +1,7 @@
 Open Settings, **Switches and template** to choose your [[van template|Van templates]] and change how switches and tanks look on the page. The template is at the top of the page, your switches below it.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-redvision-esphome/images/set-switches.png" width="320" alt="The Switches and template card in Settings"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-redvision-esphome/images/customise-full.png" width="300" alt="The Switches page"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-openarc-esphome/images/set-switches.png" width="320" alt="The Switches and template card in Settings"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-openarc-esphome/images/customise-full.png" width="300" alt="The Switches page"></p>
 
 - **Names:** tap a name to change it. Names start as the ones in your RedVision setup.
 - **Icons:** tap the icon to pick another.

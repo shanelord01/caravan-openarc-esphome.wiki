@@ -1,6 +1,6 @@
 The RedVision display keeps its own history of the battery and solar. The unit reads it every 15 minutes and shows it on the **History** page, opened from **History** on the battery card.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-redvision-esphome/images/history.png" width="300" alt="The History page"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-openarc-esphome/images/history.png" width="300" alt="The History page"></p>
 
 - **Battery, last 24 hours:** state of charge each hour, with the lowest and highest.
 - **Battery, each day:** the lowest and highest each day, for about a month.

@@ -10,7 +10,7 @@ The van needs internet (4G, 5G or Starlink), left on while it is stored.
 
 ## Tailscale on the unit
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-redvision-esphome/images/set-vpn.png" width="320" alt="The Remote access card"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-openarc-esphome/images/set-vpn.png" width="320" alt="The Remote access card"></p>
 
 1. In the Tailscale admin console, open **Settings**, **Keys**, **Generate auth key**. Leave **Reusable** off.
 2. Sign in as admin, open Settings, **Remote access (Tailscale)**, paste the key and tap **Save key**.
@@ -21,4 +21,4 @@ The van needs internet (4G, 5G or Starlink), left on while it is stored.
 
 Never forward a port on the router to the unit instead: its page isn't encrypted. See [[Security]].
 
-Full guide: [Check the van from anywhere](https://github.com/shanelord01/caravan-redvision-esphome/blob/caravan/docs/remote-access.md).
+Full guide: [Check the van from anywhere](https://github.com/shanelord01/caravan-openarc-esphome/blob/caravan/docs/remote-access.md).

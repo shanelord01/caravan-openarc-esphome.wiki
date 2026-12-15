@@ -4,7 +4,7 @@ A template sets the names, icons, hidden options and **All Lights** for one bran
 
 Open Settings, **Switches and template**. The template part is at the top of the page.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-redvision-esphome/images/switches-top.png" width="300" alt="The van template at the top of the Switches page"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-openarc-esphome/images/switches-top.png" width="300" alt="The van template at the top of the Switches page"></p>
 
 - **In use:** the template your van has now. When it has been updated, **Use the newer version** appears.
 - **Matches your van:** templates whose outputs are all in your van. Most owners only need this.
@@ -21,7 +21,7 @@ During [[Setup]], the page shows the templates that match your van, with **See a
 
 Before applying, the page lists what **All Lights** will switch, by the names in RedVision, and warns if any of them don't look like lights. After applying, it asks:
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-redvision-esphome/images/template-check.png" width="320" alt="Working as intended? Yes, keep it or Put it back"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-openarc-esphome/images/template-check.png" width="320" alt="Working as intended? Yes, keep it or Put it back"></p>
 
 Check the names and icons, and try All Lights. **Yes, keep it** keeps the template. **Put it back** restores the names, icons, hidden switches and All Lights from before. If saving fails partway, the page puts everything back by itself.
 
@@ -29,4 +29,4 @@ The question shows on the phone or computer that applied the template, until you
 
 ## Sharing yours
 
-Set up your switches the way you want them and tap **Save**, then use **Save as a file** and post it in [Discussions, Templates](https://github.com/shanelord01/caravan-redvision-esphome/discussions/categories/templates). The [step-by-step guide](https://github.com/shanelord01/caravan-redvision-esphome/discussions/2) uses the Zone RV template as the example. The file format is in [templates/README.md](https://github.com/shanelord01/caravan-redvision-esphome/blob/caravan/templates/README.md).
+Set up your switches the way you want them and tap **Save**, then use **Save as a file** and post it in [Discussions, Templates](https://github.com/shanelord01/caravan-openarc-esphome/discussions/categories/templates). The [step-by-step guide](https://github.com/shanelord01/caravan-openarc-esphome/discussions/2) uses the Zone RV template as the example. The file format is in [templates/README.md](https://github.com/shanelord01/caravan-openarc-esphome/blob/caravan/templates/README.md).

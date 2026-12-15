@@ -21,4 +21,4 @@ The unit only switches what RedVision already lets you switch, and reads the bat
 4. The unit out of sight, as anyone in the van can reset its passwords with the button.
 5. Backup codes kept at home.
 
-Full guide, including what isn't encrypted: [Security](https://github.com/shanelord01/caravan-redvision-esphome/blob/caravan/docs/security.md).
+Full guide, including what isn't encrypted: [Security](https://github.com/shanelord01/caravan-openarc-esphome/blob/caravan/docs/security.md).

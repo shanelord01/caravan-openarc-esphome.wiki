@@ -4,4 +4,4 @@ Every reading, tank and switch appears in Home Assistant. Switches are named by 
 
 The daily battery and solar readings go into Home Assistant's long-term statistics, so they stay beyond the display's own month of [[History]].
 
-Full guide: [Home Assistant](https://github.com/shanelord01/caravan-redvision-esphome/blob/caravan/docs/home-assistant.md).
+Full guide: [Home Assistant](https://github.com/shanelord01/caravan-openarc-esphome/blob/caravan/docs/home-assistant.md).

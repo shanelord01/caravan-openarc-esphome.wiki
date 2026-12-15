@@ -1,6 +1,6 @@
 The display can only talk to one Bluetooth device at a time: this unit or the RedVision phone app.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-redvision-esphome/images/set-connection.png" width="320" alt="The Connection card"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-openarc-esphome/images/set-connection.png" width="320" alt="The Connection card"></p>
 
 **Connect to the display** in Settings, **Connection**:
 
@@ -12,6 +12,6 @@ The display can only talk to one Bluetooth device at a time: this unit or the Re
 
 ## Pairing
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-redvision-esphome/images/set-pair.png" width="320" alt="The Pair with the display card"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-openarc-esphome/images/set-pair.png" width="320" alt="The Pair with the display card"></p>
 
 Pairing is needed once. On the display, open **Settings**, **Bluetooth**. Tap **Pair now** on the page, then type the 6-digit code the display shows. It sends by itself on the sixth digit. The card shows the display seen nearby and the paired display's address.

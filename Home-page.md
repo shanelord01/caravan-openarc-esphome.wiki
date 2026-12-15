@@ -1,6 +1,6 @@
 The home page shows the van at a glance. On a phone it is one column. On a tablet or computer, the battery, charging and water sit on the left and the switches on the right.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-redvision-esphome/images/home-phone-full.png" width="300" alt="The whole home page on a phone"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-openarc-esphome/images/home-phone-full.png" width="300" alt="The whole home page on a phone"></p>
 
 ## Along the top
 
@@ -22,6 +22,6 @@ Switches are grouped into **Lights**, **Water** (pumps) and **Power and devices*
 
 If the unit isn't connected to the display, a note explains why (for example, the RedVision phone app has the display) with a **Connect now** button.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-redvision-esphome/images/home-tablet.png" width="700" alt="Home page on a tablet"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-openarc-esphome/images/home-tablet.png" width="700" alt="Home page on a tablet"></p>
 
 Names, icons and which switches show are set in [[Switches and tanks]].
