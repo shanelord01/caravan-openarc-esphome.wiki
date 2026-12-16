@@ -6,7 +6,7 @@ Open Settings, **Switches and template** to choose your [[van template|Van templ
 - **Names:** tap a name to change it. Names start as the ones in your RedVision setup.
 - **Icons:** tap the icon to pick another.
 - **Show or hide:** the eye hides a switch or tank you never use.
-- **Tag:** each row shows where it is wired, like **R1 out 6** (Rogue 1, output 6). Home Assistant names it **Rogue 1 Output 6**.
+- **Tag:** each row shows the module type and where it is wired, like **Rogue 1 out 6**. Home Assistant names it **Module 1 Output 6**.
 - **Water tanks:** the arrows set their order on the home page.
 - **Option:** a switch marked **Option** is fitted to some vans only, and starts hidden.
 - **Read names from RedVision:** reads the names again, for example after you renamed an output on the display. The unit restarts to pick them up.

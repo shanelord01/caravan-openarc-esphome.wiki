@@ -8,6 +8,8 @@
 - [[Looks]]
 
 **Settings**
+- [[Storage profile]]
+- [[Advanced settings]]
 - [[Access and kiosks]]
 - [[Connection and pairing]]
 - [[Wi-Fi]]
