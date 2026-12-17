@@ -13,6 +13,8 @@ Try it first in the **[demo](https://shanelord01.github.io/caravan-openarc-espho
 | [[Switches and tanks]] | Rename, re-icon, hide and reorder switches and tanks |
 | [[Van templates]] | Ready-made names and icons for your caravan brand or model |
 | [[Looks]] | Spring, summer, autumn and winter colours, light or dark |
+| [[Screen]] | The AtomS3R's screen: pages, the button and night mode |
+| [[Air conditioner]] | The Webasto aircon in Zone RV vans, by infrared from an AtomS3R |
 | [[Access and kiosks]] | Admin password, access password, who can use the page, kiosk tablets, backup codes |
 | [[Connection and pairing]] | How the unit shares the display with the RedVision app, and pairing |
 | [[Wi-Fi]] | Up to three Wi-Fi networks and the setup hotspot |

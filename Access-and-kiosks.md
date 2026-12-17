@@ -3,7 +3,7 @@ The page has three kinds of access: admin, family and friends, and kiosk tablets
 | Who | What they can do |
 |---|---|
 | Admin | Everything: Wi-Fi, connection, pairing, switches, remote access, updates, passwords and kiosks |
-| Family and friends | See the page, switch things, and change the colours and light or dark |
+| Family and friends | See the page, switch things, dim lights, use the air conditioner, and change the colours and light or dark |
 | Kiosk | A tablet that stays on in the van as a control panel: the same as family and friends, and always signed in |
 
 ## Who can use this page
@@ -44,6 +44,6 @@ The sign-in page appears when Who can use this page is **Nobody**, or an access 
 
 ## Lost everything
 
-Hold the unit's button for 10 seconds, then let go: the front of an AtomS3 Lite or AtomS3R, or BOOT on a Freenove board. Both passwords, the codes, kiosks and sign-ins are cleared. No light shows that it worked, so open the page to check.
+Hold the unit's button for 10 seconds, then let go: the front of an AtomS3 Lite or AtomS3R, or BOOT on a Freenove board. Both passwords, the codes, kiosks and sign-ins are cleared. No light shows that it worked, so open the page to check. On an AtomS3R, the screen counts down and says when to let go.
 
 Full guide: [Access, passwords and kiosks](https://github.com/shanelord01/caravan-openarc-esphome/blob/caravan/docs/sign-in.md).

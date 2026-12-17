@@ -3,6 +3,8 @@
 | Size | Tiny, in its own case | Tiny, in its own case | A bare board: needs a case |
 | Page, switches, Home Assistant | Yes | Yes | Yes |
 | Runs Tailscale by itself | No | Yes | Yes |
+| Screen | No | Yes, see [[Screen]] | No |
+| Air conditioner by infrared (Zone RV) | No | Yes, from right under the aircon | No |
 
 The AtomS3 Lite does everything if your router runs Tailscale or you use Home Assistant. Pick an AtomS3R or Freenove board for Tailscale on the unit.
 

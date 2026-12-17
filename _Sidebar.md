@@ -6,6 +6,8 @@
 - [[Switches and tanks]]
 - [[Van templates]]
 - [[Looks]]
+- [[Screen]]
+- [[Air conditioner]]
 
 **Settings**
 - [[Storage profile]]

@@ -16,11 +16,13 @@ Find the page at `http://openarc.local`, or the unit's address from your router,
 
 The hotspot only opens when none of the saved networks can be reached. If one still can, the unit stays on it. This happens when the van is parked in range of a network it already knows, such as your home Wi-Fi. Holding the unit's button clears the page's passwords, not the Wi-Fi.
 
-To set the new network over USB:
+If the unit is still on a network you can reach, open the page and add the new network in Settings, **Network and remote access**, **Wi-Fi networks**.
+
+Otherwise, set it over USB:
 
 1. Plug the unit into a computer with a USB data cable.
 2. In Chrome or Edge on that computer, go to `https://web.esphome.io`. Safari and Firefox can't reach USB devices.
 3. Click **Connect** and pick the unit's port.
 4. Choose **Configure Wi-Fi**, pick the network and type its password.
 
-The unit joins it straight away.
+The unit joins it straight away. After a restart it prefers networks saved on the page, so remove the old one there if it's still in range.
