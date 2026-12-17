@@ -11,3 +11,16 @@ If no saved network can be reached, the unit starts its own hotspot, **Openarc S
 Once the unit has joined a network, the hotspot comes back whenever none of its networks can be reached. Once an admin password is set, anyone who joins gets the sign-in page, and changing the Wi-Fi there needs the admin password.
 
 Find the page at `http://openarc.local`, or the unit's address from your router, like `http://192.168.2.124`. Always type `http://`.
+
+## It won't join a new network
+
+The hotspot only opens when none of the saved networks can be reached. If one still can, the unit stays on it. This happens when the van is parked in range of a network it already knows, such as your home Wi-Fi. Holding the unit's button clears the page's passwords, not the Wi-Fi.
+
+To set the new network over USB:
+
+1. Plug the unit into a computer with a USB data cable.
+2. In Chrome or Edge on that computer, go to `https://web.esphome.io`. Safari and Firefox can't reach USB devices.
+3. Click **Connect** and pick the unit's port.
+4. Choose **Configure Wi-Fi**, pick the network and type its password.
+
+The unit joins it straight away.
