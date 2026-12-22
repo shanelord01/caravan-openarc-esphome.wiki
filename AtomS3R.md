@@ -36,8 +36,8 @@ If the screen says **Not on Wi-Fi**, wait two minutes for the **Openarc Setup** 
 4. Tap **Pair now** and type in the 6-digit code from the display. Then tap **Next**.
 5. Tap **Read names now** if it's there. Pick your [[van template|Van templates]], or **No template**, and tap **Next**.
 6. Choose how it connects:
-   - **Stay connected** for a 24/7 connection. The RedVision app can't connect while this is on.
-   - **Check periodically** if you still use the RedVision app. Tap **Connect now** before you use a switch.
+   - **Always on** for a kiosk tablet, or for Home Assistant and dashboard data 24/7. The RedVision app can't connect while this is on.
+   - **Connect when in use** if you still use the RedVision app sometimes. The unit connects whenever its page or Openarc Remote is open, and lets go about 2 minutes after you close them.
 7. Tap **Next**.
 
 [[Setup]] has a picture of each step.

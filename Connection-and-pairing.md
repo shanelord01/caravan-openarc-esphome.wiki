@@ -1,11 +1,11 @@
 The display can only talk to one Bluetooth device at a time: this unit or the RedVision phone app.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-openarc-esphome/images/set-connection.png" width="320" alt="The Connection card"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/shanelord01/caravan-openarc-esphome/images/set-connection.png" width="320" alt="The Bluetooth settings"></p>
 
 **Connect to the display** in Settings, **Display**, **Bluetooth**:
 
-- **Stay connected:** a 24/7 connection. The RedVision app can't connect while this is on.
-- **Check periodically:** for people who still use the RedVision app. Connects for a few seconds every few minutes, and skips a check while the app is in use. Tap **Connect now** before you use a switch.
+- **Always on:** for a kiosk tablet, or Home Assistant and dashboard data 24/7. The RedVision app can't connect while this is on.
+- **Connect when in use:** for people who still use the RedVision app sometimes. Connects whenever the page or Openarc Remote is open, and lets go about 2 minutes after you close them. Also checks for a few seconds every few minutes to update Home Assistant, unless the RedVision app has the display.
 - **Off (phone app):** leaves the display to the phone app.
 
 **Connect now** connects straight away.
