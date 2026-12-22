@@ -1,3 +1,5 @@
+Setting up an AtomS3R? Start with [[AtomS3R]], which begins with the QR code on its screen.
+
 The first time you open the page, a short setup walks you through everything. **Finish later** leaves it for now, and Settings, **Run setup again** starts it over.
 
 ### 1. Welcome

@@ -22,6 +22,7 @@ Try it first in the **[demo](https://shanelord01.github.io/caravan-openarc-espho
 | [[Security]] | What the unit can reach and how it is protected |
 | [[Updates]] | New versions, installed from the page |
 | [[Help and logs]] | Home screen tips, faults and the live log |
+| [[AtomS3R]] | Setting up an AtomS3R from the QR code on its screen |
 | [[Setup]] | The step-by-step setup on first use |
 | [[Home Assistant]] | Using the unit from Home Assistant |
 | [[Boards]] | Which board to buy and how to install |

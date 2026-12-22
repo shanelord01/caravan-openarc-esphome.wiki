@@ -21,6 +21,7 @@
 
 **Getting started**
 - [[Boards]]
+- [[AtomS3R]]
 - [[Setup]]
 - [[Home Assistant]]
 - [[Security]]
