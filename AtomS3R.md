@@ -64,4 +64,4 @@ Brightness, night mode and the rest are on the [[Screen]] page.
 
 Use [[Tailscale|Remote access]]. It's free. Openarc Remote, a paid phone app, is coming soon.
 
-> This is a community project. It is not made, supported or endorsed by REDARC or Zone RV. Use it at your own risk.
+> The Openarc firmware is a community project, and Openarc Remote is an independent app. Neither is made, supported or endorsed by REDARC or Zone RV. Use them at your own risk.

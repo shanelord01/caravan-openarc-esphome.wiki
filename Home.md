@@ -29,4 +29,4 @@ Try it first in the **[demo](https://shanelord01.github.io/caravan-openarc-espho
 
 Full guides live in the project's [docs](https://github.com/shanelord01/caravan-openarc-esphome/tree/caravan/docs). Questions are welcome in [Discussions](https://github.com/shanelord01/caravan-openarc-esphome/discussions).
 
-> This is a community project. It is not made, supported or endorsed by REDARC or Zone RV. Use it at your own risk.
+> The Openarc firmware is a community project, and Openarc Remote is an independent app. Neither is made, supported or endorsed by REDARC or Zone RV. Use them at your own risk.
