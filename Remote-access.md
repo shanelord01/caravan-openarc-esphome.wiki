@@ -6,6 +6,8 @@ To reach the page from home or anywhere else, use [Tailscale](https://tailscale.
 | Through Home Assistant | Home Assistant in the van with the Tailscale add-on |
 | Tailscale on the unit | An AtomS3R or a Freenove ESP32-S3 board |
 
+Openarc Remote is an optional paid app that reaches the unit with no Tailscale account. It needs an AtomS3R or a Freenove board. You don't need it: the unit's web page is free and will stay free, on the van's Wi-Fi and over Tailscale. Details are at [openarc.au](https://openarc.au).
+
 The van needs internet (4G, 5G or Starlink), left on while it is stored.
 
 ## Tailscale on the unit

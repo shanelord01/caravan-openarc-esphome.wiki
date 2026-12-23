@@ -62,6 +62,6 @@ Brightness, night mode and the rest are on the [[Screen]] page.
 
 ## Away from the van
 
-Use [[Tailscale|Remote access]]. It's free. Openarc Remote, a paid phone app, is coming soon.
+Use [[Tailscale|Remote access]]. Openarc Remote is an optional paid app that reaches the unit with no Tailscale account. You don't need it: the unit's web page is free and will stay free, on the van's Wi-Fi and over Tailscale. Details are at [openarc.au](https://openarc.au).
 
 > The Openarc firmware is a community project, and Openarc Remote is an independent app. Neither is made, supported or endorsed by REDARC or Zone RV. Use them at your own risk.
